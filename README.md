@@ -1,1 +1,2 @@
-# hackathon-teamstatic
+# TeamSync — I2
+A browser-only decision tool for international student start-ups. Open index.html or publish it with GitHub Pages. No dependencies, accounts, API keys or backend. Sample scores are illustrative. The weighted matrix uses sum(weight × score)/sum(weight). Decision framing, devil's advocate, groupthink checks and review conditions are embedded. This is a shared-screen facilitation tool, not a real-time multi-user voting platform. Entries are not persisted; download the brief before closing. Test on desktop and mobile before submission.
